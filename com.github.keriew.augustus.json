@@ -19,8 +19,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/Keriew/augustus.git",
-                    "tag": "v4.0.0",
-                    "commit": "3edf0f889c977a63117c555d4ef3d0891d797664",
+                    "tag": "v5.0.0",
+                    "commit": "ce9e4f454b45fb1c976f19ca366024e33c6231b1",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
